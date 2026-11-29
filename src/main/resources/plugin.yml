@@ -1,0 +1,11 @@
+name: SleepOPItems
+version: 1.0.0
+main: com.enderdevelopment.plugin.Main
+author: EnderDevelopment
+description: Gives OP items to players when they sleep
+authors: [EnderDevelopment]
+api-version: "1.21"
+commands:
+  sleepopitems:
+    description: Main command for SleepOPItems plugin.
+    usage: /sleepopitems
